@@ -97,5 +97,18 @@ class OfferAnalyzerTest {
             "Aceptar",
         )
         assertNull(UberOfferParser.parseScreenTexts(historyNodes))
+
+        val suffixFormatNodes = listOf(
+            "Exclusivo",
+            "5.333 CLP",
+            "3 min (650 m)",
+            "18 min (14,2 km)",
+            "Labranza, Temuco",
+        )
+        val parsedSuffix = UberOfferParser.parseScreenTexts(suffixFormatNodes)
+        assertNotNull(parsedSuffix)
+        assertEquals(5333, parsedSuffix!!.offerClp)
+        assertEquals(0.65, parsedSuffix.pickupKm, 0.01)
+        assertEquals(14.2, parsedSuffix.tripKm, 0.01)
     }
 }
