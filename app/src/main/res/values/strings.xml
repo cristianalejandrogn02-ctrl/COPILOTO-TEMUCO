@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Copiloto Temuco</string>
+    <string name="accessibility_service_label">Copiloto Temuco (Lector Uber)</string>
+    <string name="accessibility_service_description">Lee únicamente el monto, distancia y destino de las ofertas en Uber Driver para calcular en tiempo real tu ganancia limpia considerando bencina, vuelta vacía y peajes de La Araucanía (Quepe y Laterales). No realiza clics automáticos.</string>
+</resources>

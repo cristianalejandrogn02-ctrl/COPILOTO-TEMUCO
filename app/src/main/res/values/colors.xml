@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#07080A</color>
+    <color name="surface">#101319</color>
+    <color name="surface_elevated">#171B24</color>
+    <color name="border">#242938</color>
+
+    <!-- Paleta pastel serena (Midnight Cockpit) -->
+    <color name="mint">#A3DFC2</color>
+    <color name="mint_bg">#0E2119</color>
+    <color name="lavender">#B9B4F2</color>
+    <color name="lavender_bg">#19172B</color>
+    <color name="sky">#9EC5E8</color>
+    <color name="sky_bg">#121E2A</color>
+    <color name="peach">#F3C19D</color>
+    <color name="peach_bg">#261A12</color>
+    <color name="rose">#EEABA5</color>
+    <color name="rose_bg">#261616</color>
+
+    <color name="text_primary">#F3F5F8</color>
+    <color name="text_secondary">#B5BDCB</color>
+    <color name="text_muted">#7D8698</color>
+    <color name="dark_on_pastel">#07110C</color>
+</resources>
